@@ -1,29 +1,47 @@
-### Hi, I'm Mutasim 👋
-
-Self-taught dev from Ghana. I spend most of my time on two things: building
-full-stack web apps, and offensive security — writing C2 tooling and implants
-in labs I own and control.
-
-No CS degree. I just build a lot and read the source when I get stuck.
-
-Most of my repos are private. A few things I've worked on:
-
-- **[Ballotwave](https://github.com/fulplan/Ballotwave)** — multi-tenant voting platform for African schools. Web + USSD ballots, Mobile Money payments, real-time results. *(public)* `React` `Node` `Postgres`
-- **Antilt** — offline-first POS for Ghanaian shops. Runs on cheap phones, syncs when the network comes back. `React` `tRPC` `Prisma` `Postgres`
-- **ShopAmerica** — e-commerce storefront on a headless backend. `Next.js` `Medusa`
-- **Nokware** — public-sector data platform with an append-only audit trail. `Python` `Postgres`
-- **Red-team tooling** — C2 frameworks, Windows/Android implants, malleable profiles. `Rust` `C` `C++` `Java` *(lab-only, authorized)*
-
-**Stack:** TypeScript · Rust · C · Python · React · Node · Postgres · Docker
-
-Still learning. Always building.
-
-<br>
-
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=fulplan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent)
+# Mutasim Abubakar
+
+**Full-stack engineer · Offensive-security practitioner**
+
+Self-taught, based in Ghana. I build systems for low-bandwidth Africa and write
+red-team tooling in labs I own and control.
+
+![full-stack](https://img.shields.io/badge/full--stack-engineer-3178C6)
+![security](https://img.shields.io/badge/offensive--security-authorized--labs-DC2626)
+![location](https://img.shields.io/badge/Ghana-1E7A46)
+
+[GitHub](https://github.com/fulplan) · [Writing](https://fulplan.medium.com) · [X](https://x.com/fulplan)
 
 </div>
 
-<sub>[fulplan.medium.com](https://fulplan.medium.com) · [@fulplan](https://x.com/fulplan)</sub>
+---
+
+## What I do
+
+- **Build** — production web systems: multi-tenant SaaS, web + USSD voting, Mobile Money payments, offline-first point of sale.
+- **Break** — C2 frameworks, implants, and malleable profiles in isolated, authorized labs.
+- **Share** — write what I learn on [Medium](https://fulplan.medium.com).
+
+## Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Ballotwave](https://github.com/fulplan/Ballotwave) | Digital voting for African schools — web + USSD ballots, Mobile Money payments, live results | React · TypeScript · Node · Postgres |
+| Antilt | Offline-first POS for small shops in Ghana | React · tRPC · Prisma · Postgres |
+| ShopAmerica | Headless e-commerce storefront | Next.js · Medusa |
+| Nokware | Public-sector platform with an append-only audit trail | Python · Postgres |
+| Red-team lab | C2 frameworks, Windows/Android implants, malleable profiles — authorized lab use only | Rust · C · C++ · Java |
+
+## Stack
+
+TypeScript · React · Node.js · Python · Rust · C/C++ · PostgreSQL · Docker
+
+## Now
+
+Building Ballotwave. Reading source when I get stuck. Always learning.
+
+## Open to
+
+Collaboration on developer tools, secure systems, and products for African users.
+Reach me on [X](https://x.com/fulplan).
