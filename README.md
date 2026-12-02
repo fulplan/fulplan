@@ -2,10 +2,7 @@
 
 # Mutasim Abubakar
 
-**Full-stack engineer · Offensive-security practitioner**
-
-Self-taught, based in Ghana. I build systems for low-bandwidth Africa and write
-red-team tooling in labs I own and control.
+Self-taught, based in Ghana. I build systems for low-bandwidth Africa and write red-team tooling in labs I own and control.
 
 ![full-stack](https://img.shields.io/badge/full--stack-engineer-3178C6)
 ![security](https://img.shields.io/badge/offensive--security-authorized--labs-DC2626)
@@ -43,5 +40,7 @@ Building Ballotwave. Reading source when I get stuck. Always learning.
 
 ## Open to
 
-Collaboration on developer tools, secure systems, and products for African users.
-Reach me on [X](https://x.com/fulplan).
+- **Collaborate** — developer tools and secure systems for African users.
+- **Talk** — red-team tooling, detection, and low-bandwidth engineering.
+
+Find me on [X](https://x.com/fulplan).
