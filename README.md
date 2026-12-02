@@ -8,6 +8,7 @@ No CS degree. I just build a lot and read the source when I get stuck.
 
 Most of my repos are private. A few things I've worked on:
 
+- **[Ballotwave](https://github.com/fulplan/Ballotwave)** — multi-tenant voting platform for African schools. Web + USSD ballots, Mobile Money payments, real-time results. *(public)* `React` `Node` `Postgres`
 - **Antilt** — offline-first POS for Ghanaian shops. Runs on cheap phones, syncs when the network comes back. `React` `tRPC` `Prisma` `Postgres`
 - **ShopAmerica** — e-commerce storefront on a headless backend. `Next.js` `Medusa`
 - **Nokware** — public-sector data platform with an append-only audit trail. `Python` `Postgres`
