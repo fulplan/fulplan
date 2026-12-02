@@ -2,7 +2,7 @@
 
 # Mutasim Abubakar
 
-Self-taught, based in Ghana. I build systems for low-bandwidth Africa and write red-team tooling in labs I own and control.
+Build systems. Break systems. Permission.
 
 ![full-stack](https://img.shields.io/badge/full--stack-engineer-3178C6)
 ![security](https://img.shields.io/badge/offensive--security-authorized--labs-DC2626)
