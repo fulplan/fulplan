@@ -4,43 +4,33 @@
 
 Build systems. Break systems. Permission.
 
-![full-stack](https://img.shields.io/badge/full--stack-engineer-3178C6)
-![security](https://img.shields.io/badge/offensive--security-authorized--labs-DC2626)
-![location](https://img.shields.io/badge/Ghana-1E7A46)
-
 [GitHub](https://github.com/fulplan) · [Writing](https://fulplan.medium.com) · [X](https://x.com/fulplan)
 
 </div>
 
 ---
 
-## What I do
+I build web apps in Ghana. I also study offensive security in my own lab.
 
-- **Build** — production web systems: multi-tenant SaaS, web + USSD voting, Mobile Money payments, offline-first point of sale.
-- **Break** — C2 frameworks, implants, and malleable profiles in isolated, authorized labs.
-- **Share** — write what I learn on [Medium](https://fulplan.medium.com).
+## Work
 
-## Selected work
+- [Ballotwave](https://github.com/fulplan/Ballotwave) — voting for schools. Web, USSD, Mobile Money. React, Node, Postgres.
+- Nokware — a public-sector data platform with an audit trail. Python, Postgres.
+- Antilt — a shop POS that works offline. React, Prisma, Postgres.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Ballotwave](https://github.com/fulplan/Ballotwave) | Digital voting for African schools — web + USSD ballots, Mobile Money payments, live results | React · TypeScript · Node · Postgres |
-| Antilt | Offline-first POS for small shops in Ghana | React · tRPC · Prisma · Postgres |
-| ShopAmerica | Headless e-commerce storefront | Next.js · Medusa |
-| Nokware | Public-sector platform with an append-only audit trail | Python · Postgres |
-| Red-team lab | C2 frameworks, Windows/Android implants, malleable profiles — authorized lab use only | Rust · C · C++ · Java |
+Most of my work is private.
 
-## Stack
+## Skills
 
-TypeScript · React · Node.js · Python · Rust · C/C++ · PostgreSQL · Docker
+TypeScript · React · Node.js · Python · Rust · C · PostgreSQL
 
 ## Now
 
-Building Ballotwave. Reading source when I get stuck. Always learning.
+Building Ballotwave. Reading source code. Learning.
 
 ## Open to
 
-- **Collaborate** — developer tools and secure systems for African users.
-- **Talk** — red-team tooling, detection, and low-bandwidth engineering.
+- Working on web tools for African users.
+- Talking about security and privacy.
 
 Find me on [X](https://x.com/fulplan).
