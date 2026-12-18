@@ -16,7 +16,7 @@ Not for the demo WiFi. For Ghana.
 
 #### Stack
 
-- **Python** — the first language I reach for: security tooling, PoCs, automation. Most of the receipts live in the lab.
+- **Python** — the first language I reach for: security tooling, PoCs, automation.
 - **Web** —  MongoDB → **PostgreSQL**. React · Express · Node.js · Postgres — TypeScript where it counts.
 - **Also in rotation:**   Java · Godot + Blender · Docker.
 
