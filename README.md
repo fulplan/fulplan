@@ -1,5 +1,3 @@
-# Mutasim Abubakar
-
 ### I break systems because I build them — or build them because I know how they break?
 
 I work both sides of that question. Building teaches me what attackers assume. Breaking teaches me what builders skip. Most people pick a side — the overlap is where the interesting engineering lives.
